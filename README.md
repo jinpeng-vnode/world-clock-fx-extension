@@ -50,3 +50,7 @@
 ## v1.4.3 防谷歌翻译
 
 - 浮窗宿主、Shadow 根容器与弹窗页面标记 `translate="no"` / `notranslate`（弹窗另加 `<meta name="google" content="notranslate">`），网页开启谷歌翻译时城市名、时间、金额、按钮文字保持原样。
+
+## v1.4.4 收窄权限
+
+- manifest 的 host_permissions 去掉 `http://*/*`、`https://*/*`，只留 lib/fx.js 实际请求的三个汇率域名：open.er-api.com、cdn.jsdelivr.net、latest.currency-api.pages.dev。网页浮窗仍由 content_scripts 的 matches 注入。
